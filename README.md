@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Sophie (16)<br><br>🔬 Interested in chemistry, AI/LLMs, and robotics  <br>🤖 Building Arduino projects (hand-tracking RGB LEDs, upcoming BB-8 Bluetooth robot)  <br>🧠 I like turning ideas into real, working systems  <br>♠️ Fun fact: I do cardistry<br><br>🔗 Projects: oriema.com | shotbysophiej.com<br>
+👋 Hi, I’m Sophie (17)<br><br>🔬 Interested in chemistry, AI/LLMs, and robotics  <br>🤖 Building Arduino projects (hand-tracking RGB LEDs, upcoming BB-8 Bluetooth robot)  <br>🧠 I like turning ideas into real, working systems  <br>♠️ Fun fact: I do cardistry<br><br>🔗 Projects: oriema.com | shotbysophiej.com<br>
 
 
 ## 🌐 Socials:
